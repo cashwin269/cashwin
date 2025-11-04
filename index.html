@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crafts by Mukesh</title>
+    
+    <style>
+        /* Reset some defaults */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Poppins", sans-serif;
+            color: #333;
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background: #3e2723;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffb74d;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: #ffb74d;
+            color: #3e2723;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #ffa726;
+        }
+
+        /* Products Section */
+        .products {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .products h2 {
+            margin-bottom: 30px;
+            color: #3e2723;
+        }
+
+        .product-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            padding: 15px;
+            width: 250px;
+            transition: transform 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* About Section */
+        .about {
+            background: #fff3e0;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #3e2723;
+            margin-bottom: 20px;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: #ffe0b2;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .contact a {
+            color: #3e2723;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #3e2723;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            nav ul li {
+                margin: 10px 0;
+            }
+
+            .product-grid {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Crafts by Mukesh</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Welcome to Crafts by Mukesh</h1>
+        <p>Handmade crafts made with love and creativity.</p>
+        <a href="#products" class="btn">Explore Products</a>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <h2>Our Crafts</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="https://via.placeholder.com/250" alt="Craft 1">
+                <h3>Handmade Vase</h3>
+                <p>Beautiful clay vase crafted by hand.</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/250" alt="Craft 2">
+                <h3>Bamboo Basket</h3>
+                <p>Eco-friendly bamboo basket for daily use.</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/250" alt="Craft 3">
+                <h3>Wooden Sculpture</h3>
+                <p>Intricate wooden sculpture for home décor.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Mukesh</h2>
+        <p>Mukesh is a passionate artisan who creates unique handmade crafts inspired by nature and tradition. Each piece tells a story and is crafted with attention to detail.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Interested in a custom craft or collaboration?</p>
+        <p>Email: <a href="mailto:craftsbymukesh@gmail.com">craftsbymukesh@gmail.com</a></p>
+    </section>
+
+    
+    <footer>
+        <p>© 2025 Crafts by Mukesh | Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>
